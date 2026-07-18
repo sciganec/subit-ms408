@@ -1,0 +1,80 @@
+{
+  "MS408_Herbal": {
+    "corpus": "MS408_Herbal",
+    "tokens": 33754,
+    "unique": 7268,
+    "zipf_alpha": 0.9014127809766733,
+    "heaps_beta": 0.7194693334890023,
+    "burstiness": 0.25668422791755263,
+    "graph_density": 0.03614670515669457,
+    "clustering": 0.20741922484676603,
+    "symmetry_index": 0.9306414848583523,
+    "dominant_subit": 0.6338289962825279,
+    "subit_transition_entropy": 1.547614312112435
+  },
+  "Random": {
+    "corpus": "Random",
+    "tokens": 33754,
+    "unique": 33487,
+    "zipf_alpha": 0.026843439746463034,
+    "heaps_beta": 0.9975635850887147,
+    "burstiness": -0.6058880256254592,
+    "graph_density": 0.015142775653099403,
+    "clustering": 0.02275572168981934,
+    "symmetry_index": 0.8897989575577067,
+    "dominant_subit": 0.6538461538461539,
+    "subit_transition_entropy": 1.3932971635994629
+  },
+  "Markov-1": {
+    "corpus": "Markov-1",
+    "tokens": 33754,
+    "unique": 5256,
+    "zipf_alpha": 1.0082788131319873,
+    "heaps_beta": 0.6437913639693517,
+    "burstiness": 0.010511505719310399,
+    "graph_density": 0.030955287906286093,
+    "clustering": 0.20407981258453572,
+    "symmetry_index": 0.9460192857488976,
+    "dominant_subit": 0.6007259528130672,
+    "subit_transition_entropy": 1.6508942324132097
+  },
+  "Markov-2": {
+    "corpus": "Markov-2",
+    "tokens": 33754,
+    "unique": 5362,
+    "zipf_alpha": 1.009781460507835,
+    "heaps_beta": 0.628807831658475,
+    "burstiness": 0.059068107507873155,
+    "graph_density": 0.058823529411764705,
+    "clustering": 0.22099840424073927,
+    "symmetry_index": 0.9468418987838368,
+    "dominant_subit": 0.4743276283618582,
+    "subit_transition_entropy": 1.5844273683234236
+  },
+  "Zipf_Random": {
+    "corpus": "Zipf_Random",
+    "tokens": 33754,
+    "unique": 5301,
+    "zipf_alpha": 1.0147508942635208,
+    "heaps_beta": 0.6445886626935001,
+    "burstiness": -0.016059146606856575,
+    "graph_density": 0.03472983674463938,
+    "clustering": 0.17433036219075662,
+    "symmetry_index": 0.9444430028284506,
+    "dominant_subit": 0.6393762183235867,
+    "subit_transition_entropy": 1.5588035259942745
+  },
+  "Substitution_Cipher": {
+    "corpus": "Substitution_Cipher",
+    "tokens": 33754,
+    "unique": 7268,
+    "zipf_alpha": 0.9014127809766733,
+    "heaps_beta": 0.7194693334890023,
+    "burstiness": 0.25668422791755263,
+    "graph_density": 0.02596282041606923,
+    "clustering": 0.15590888263505556,
+    "symmetry_index": 0.9371207542608485,
+    "dominant_subit": 0.5832012678288431,
+    "subit_transition_entropy": 1.7554595206968329
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "herbal": {
+    "tokens_count": 4072,
+    "unique_words": 4014,
+    "graph": {
+      "nodes": 93,
+      "edges": 235
+    },
+    "invariants": {
+      "n_nodes": 93,
+      "n_edges": 235,
+      "mean_degree": 5.053763440860215,
+      "density": 0.05493221131369799,
+      "clustering": 0.32708507301037015,
+      "transitivity": 0.3675316837658419,
+      "diameter": 7,
+      "avg_path_length": 3.2177822177822177,
+      "pagerank_entropy": 6.334198368564394,
+      "lexical_entropy": 6.092786904537889,
+      "isolated_ratio": 0.08602150537634409
+    }
+  },
+  "random": {
+    "tokens_count": 4072,
+    "graph": {
+      "nodes": 97,
+      "edges": 1
+    },
+    "invariants": {
+      "n_nodes": 97,
+      "n_edges": 1,
+      "mean_degree": 0.020618556701030927,
+      "density": 0.0002147766323024055,
+      "clustering": 0.0,
+      "transitivity": 0,
+      "diameter": 1,
+      "avg_path_length": 1.0,
+      "pagerank_entropy": 6.423025910526666,
+      "lexical_entropy": 6.092786904537889,
+      "isolated_ratio": 0.979381443298969
+    }
+  }
+}

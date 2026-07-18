@@ -1,0 +1,332 @@
+{
+  "PCA": {
+    "dims_2_bins_3": {
+      "unique_states": 9,
+      "dominant_state": "0001",
+      "dominant_count": 358,
+      "dominant_ratio": 0.8483412322274881,
+      "entropy": 0.8654254325387445,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_2_bins_4": {
+      "unique_states": 12,
+      "dominant_state": "0010",
+      "dominant_count": 229,
+      "dominant_ratio": 0.542654028436019,
+      "entropy": 1.9195188899095648,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_2_bins_5": {
+      "unique_states": 18,
+      "dominant_state": "000010",
+      "dominant_count": 287,
+      "dominant_ratio": 0.6800947867298578,
+      "entropy": 1.7923997930483249,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_2_bins_8": {
+      "unique_states": 33,
+      "dominant_state": "000100",
+      "dominant_count": 177,
+      "dominant_ratio": 0.4194312796208531,
+      "entropy": 3.0001842025298973,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_3_bins_3": {
+      "unique_states": 17,
+      "dominant_state": "000101",
+      "dominant_count": 224,
+      "dominant_ratio": 0.5308056872037915,
+      "entropy": 1.8183313490109287,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_3_bins_4": {
+      "unique_states": 24,
+      "dominant_state": "001001",
+      "dominant_count": 221,
+      "dominant_ratio": 0.523696682464455,
+      "entropy": 2.366743125580113,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_3_bins_5": {
+      "unique_states": 31,
+      "dominant_state": "000010001",
+      "dominant_count": 274,
+      "dominant_ratio": 0.6492890995260664,
+      "entropy": 2.176333082729138,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_3_bins_8": {
+      "unique_states": 61,
+      "dominant_state": "000100010",
+      "dominant_count": 162,
+      "dominant_ratio": 0.38388625592417064,
+      "entropy": 3.7557717200768077,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_4_bins_3": {
+      "unique_states": 23,
+      "dominant_state": "00010101",
+      "dominant_count": 221,
+      "dominant_ratio": 0.523696682464455,
+      "entropy": 1.9799840865001734,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_4_bins_4": {
+      "unique_states": 38,
+      "dominant_state": "00100101",
+      "dominant_count": 216,
+      "dominant_ratio": 0.5118483412322274,
+      "entropy": 2.7019335277646115,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_4_bins_5": {
+      "unique_states": 47,
+      "dominant_state": "000010001010",
+      "dominant_count": 258,
+      "dominant_ratio": 0.6113744075829384,
+      "entropy": 2.650833945214198,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_4_bins_8": {
+      "unique_states": 86,
+      "dominant_state": "000100010011",
+      "dominant_count": 162,
+      "dominant_ratio": 0.38388625592417064,
+      "entropy": 4.121855270861432,
+      "n_valid": 422,
+      "n_total": 422
+    }
+  },
+  "UMAP": {
+    "dims_2_bins_3": {
+      "unique_states": 6,
+      "dominant_state": "0101",
+      "dominant_count": 188,
+      "dominant_ratio": 0.44549763033175355,
+      "entropy": 1.804063693580069,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_2_bins_4": {
+      "unique_states": 7,
+      "dominant_state": "1001",
+      "dominant_count": 121,
+      "dominant_ratio": 0.28672985781990523,
+      "entropy": 2.3197501941245124,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_2_bins_5": {
+      "unique_states": 10,
+      "dominant_state": "100000",
+      "dominant_count": 89,
+      "dominant_ratio": 0.2109004739336493,
+      "entropy": 3.1376774095052586,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_2_bins_8": {
+      "unique_states": 21,
+      "dominant_state": "111001",
+      "dominant_count": 51,
+      "dominant_ratio": 0.12085308056872038,
+      "entropy": 3.907783498838421,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_3_bins_3": {
+      "unique_states": 13,
+      "dominant_state": "010101",
+      "dominant_count": 150,
+      "dominant_ratio": 0.35545023696682465,
+      "entropy": 2.6340971348862197,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_3_bins_4": {
+      "unique_states": 19,
+      "dominant_state": "010101",
+      "dominant_count": 62,
+      "dominant_ratio": 0.14691943127962084,
+      "entropy": 3.825679068831952,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_3_bins_5": {
+      "unique_states": 29,
+      "dominant_state": "100100011",
+      "dominant_count": 51,
+      "dominant_ratio": 0.12085308056872038,
+      "entropy": 4.362768089779562,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_3_bins_8": {
+      "unique_states": 74,
+      "dominant_state": "111110110",
+      "dominant_count": 32,
+      "dominant_ratio": 0.07582938388625593,
+      "entropy": 5.702727163377771,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_4_bins_3": {
+      "unique_states": 24,
+      "dominant_state": "01010101",
+      "dominant_count": 95,
+      "dominant_ratio": 0.22511848341232227,
+      "entropy": 3.586544555958336,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_4_bins_4": {
+      "unique_states": 45,
+      "dominant_state": "01011001",
+      "dominant_count": 44,
+      "dominant_ratio": 0.10426540284360189,
+      "entropy": 4.815196080911208,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_4_bins_5": {
+      "unique_states": 64,
+      "dominant_state": "001001011001",
+      "dominant_count": 41,
+      "dominant_ratio": 0.0971563981042654,
+      "entropy": 5.344588367378799,
+      "n_valid": 422,
+      "n_total": 422
+    },
+    "dims_4_bins_8": {
+      "unique_states": 148,
+      "dominant_state": "000001101001",
+      "dominant_count": 20,
+      "dominant_ratio": 0.04739336492890995,
+      "entropy": 6.74709508190448,
+      "n_valid": 422,
+      "n_total": 422
+    }
+  },
+  "t-SNE": {
+    "dims_2_bins_3": {
+      "unique_states": 9,
+      "dominant_state": "0101",
+      "dominant_count": 97,
+      "dominant_ratio": 0.485,
+      "entropy": 2.30734238581011,
+      "n_valid": 200,
+      "n_total": 422
+    },
+    "dims_2_bins_4": {
+      "unique_states": 13,
+      "dominant_state": "0101",
+      "dominant_count": 50,
+      "dominant_ratio": 0.25,
+      "entropy": 3.1973725130546873,
+      "n_valid": 200,
+      "n_total": 422
+    },
+    "dims_2_bins_5": {
+      "unique_states": 22,
+      "dominant_state": "010010",
+      "dominant_count": 39,
+      "dominant_ratio": 0.195,
+      "entropy": 3.8944044593010427,
+      "n_valid": 200,
+      "n_total": 422
+    },
+    "dims_2_bins_8": {
+      "unique_states": 48,
+      "dominant_state": "011011",
+      "dominant_count": 27,
+      "dominant_ratio": 0.135,
+      "entropy": 5.195961883161926,
+      "n_valid": 200,
+      "n_total": 422
+    },
+    "dims_3_bins_3": {
+      "unique_states": 12,
+      "dominant_state": "010001",
+      "dominant_count": 64,
+      "dominant_ratio": 0.32,
+      "entropy": 2.7588238496264816,
+      "n_valid": 200,
+      "n_total": 422
+    },
+    "dims_3_bins_4": {
+      "unique_states": 18,
+      "dominant_state": "010110",
+      "dominant_count": 60,
+      "dominant_ratio": 0.3,
+      "entropy": 3.3335801506324647,
+      "n_valid": 200,
+      "n_total": 422
+    },
+    "dims_3_bins_5": {
+      "unique_states": 30,
+      "dominant_state": "010001010",
+      "dominant_count": 34,
+      "dominant_ratio": 0.17,
+      "entropy": 4.268954789770604,
+      "n_valid": 200,
+      "n_total": 422
+    },
+    "dims_3_bins_8": {
+      "unique_states": 82,
+      "dominant_state": "011010100",
+      "dominant_count": 23,
+      "dominant_ratio": 0.115,
+      "entropy": 5.978786299588885,
+      "n_valid": 200,
+      "n_total": 422
+    },
+    "dims_4_bins_3": {
+      "unique_states": 8,
+      "dominant_state": "00000101",
+      "dominant_count": 133,
+      "dominant_ratio": 0.665,
+      "entropy": 1.580533454972803,
+      "n_valid": 200,
+      "n_total": 422
+    },
+    "dims_4_bins_4": {
+      "unique_states": 8,
+      "dominant_state": "00010101",
+      "dominant_count": 78,
+      "dominant_ratio": 0.39,
+      "entropy": 2.147400408915058,
+      "n_valid": 200,
+      "n_total": 422
+    },
+    "dims_4_bins_5": {
+      "unique_states": 10,
+      "dominant_state": "000001010001",
+      "dominant_count": 78,
+      "dominant_ratio": 0.39,
+      "entropy": 2.421585559087039,
+      "n_valid": 200,
+      "n_total": 422
+    },
+    "dims_4_bins_8": {
+      "unique_states": 20,
+      "dominant_state": "000001011010",
+      "dominant_count": 54,
+      "dominant_ratio": 0.27,
+      "entropy": 3.509753153294227,
+      "n_valid": 200,
+      "n_total": 422
+    }
+  }
+}

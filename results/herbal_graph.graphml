@@ -1,0 +1,804 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="weight" attr.type="float" />
+  <graph edgedefault="undirected">
+    <node id="yfain" />
+    <node id="164" />
+    <node id="dol.dchol.dan" />
+    <node id="sokar.oaorar" />
+    <node id="doly" />
+    <node id="sokaiin.oty.dy" />
+    <node id="olkeedal" />
+    <node id="169" />
+    <node id="ydar.cholcthom" />
+    <node id="qotchor.daiin" />
+    <node id="ykaly" />
+    <node id="doiin.shoshy" />
+    <node id="oparairdly" />
+    <node id="ykshy.s.aram" />
+    <node id="y.chokshchy.cth" />
+    <node id="soysar.cheor" />
+    <node id="doiin.chor.chor" />
+    <node id="dcheoaiin.shky" />
+    <node id="saly" />
+    <node id="ios.an.on" />
+    <node id="opcholdg" />
+    <node id="sh" />
+    <node id="fcho.tcheychedy" />
+    <node id="195" />
+    <node id="sorain" />
+    <node id="dchor.okaiiin" />
+    <node id="otodol" />
+    <node id="opcholdy" />
+    <node id="soiin.chtain" />
+    <node id="damamm" />
+    <node id="okain.a" />
+    <node id="qotesy" />
+    <node id="shodaiin.150tol" />
+    <node id="sodal.saiin" />
+    <node id="qokal.orol" />
+    <node id="sodar.oloky" />
+    <node id="qolkaiin.shey" />
+    <node id="ykar.chedy" />
+    <node id="qoky.daiin" />
+    <node id="qolsa" />
+    <node id="otchol.odaiim" />
+    <node id="ychololkeeoldy" />
+    <node id="fary" />
+    <node id="raral" />
+    <node id="140" />
+    <node id="192" />
+    <node id="sotoiiin" />
+    <node id="sho.chokan.ody" />
+    <node id="qoa.cholar.chey" />
+    <node id="oaiirotaiin" />
+    <node id="dytchor.dary" />
+    <node id="otodara" />
+    <node id="qokar.odaiin" />
+    <node id="ol.sho.chy" />
+    <node id="saiin.olcthr" />
+    <node id="qo" />
+    <node id="ykyk.dalory" />
+    <node id="chokeol.dchoty" />
+    <node id="chotcheol.dchol" />
+    <node id="okal.chotaiin" />
+    <node id="osocthor.ytchor" />
+    <node id="ykeol" />
+    <node id="als" />
+    <node id="air" />
+    <node id="tcheol.kcheedy" />
+    <node id="ycheeo.lkeey" />
+    <node id="saiin" />
+    <node id="dary" />
+    <node id="skar.shedy" />
+    <node id="dairal" />
+    <node id="saiin.ytaiin" />
+    <node id="rchedy.qokedy" />
+    <node id="172" />
+    <node id="dolchsody" />
+    <node id="yto.chol.daiin" />
+    <node id="ychody.chotom" />
+    <node id="salf" />
+    <node id="daiin.cthey" />
+    <node id="okal" />
+    <node id="dd" />
+    <node id="ycheod" />
+    <node id="rary" />
+    <node id="chol.chey" />
+    <node id="qoar.daiin.dam" />
+    <node id="tolkeey.ctheey" />
+    <node id="qokal" />
+    <node id="ytoaiin" />
+    <node id="dchor.cthodaiin" />
+    <node id="shos.chckhol.n" />
+    <node id="otardaly" />
+    <node id="s.air" />
+    <node id="ofar.oeoldan" />
+    <node id="otol.dol.oldair" />
+    <edge source="yfain" target="sorain">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="yfain" target="okain.a">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="164" target="169">
+      <data key="d0">0.3333333333333333</data>
+    </edge>
+    <edge source="dol.dchol.dan" target="qotchor.daiin">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="dol.dchol.dan" target="opcholdg">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="dol.dchol.dan" target="opcholdy">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="dol.dchol.dan" target="dytchor.dary">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="dol.dchol.dan" target="ol.sho.chy">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="dol.dchol.dan" target="dolchsody">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="dol.dchol.dan" target="yto.chol.daiin">
+      <data key="d0">0.42857142857142855</data>
+    </edge>
+    <edge source="sokar.oaorar" target="sokaiin.oty.dy">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="sokar.oaorar" target="soysar.cheor">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="sokar.oaorar" target="sodal.saiin">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="sokar.oaorar" target="qokal.orol">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="sokar.oaorar" target="sodar.oloky">
+      <data key="d0">0.4166666666666667</data>
+    </edge>
+    <edge source="sokar.oaorar" target="qokar.odaiin">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="sokar.oaorar" target="skar.shedy">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="doly" target="saly">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="doly" target="dary">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="doly" target="dolchsody">
+      <data key="d0">0.5555555555555556</data>
+    </edge>
+    <edge source="sokaiin.oty.dy" target="doiin.shoshy">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="sokaiin.oty.dy" target="soiin.chtain">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="sokaiin.oty.dy" target="okain.a">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="sokaiin.oty.dy" target="shodaiin.150tol">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="sokaiin.oty.dy" target="sodar.oloky">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="sokaiin.oty.dy" target="qolkaiin.shey">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="sokaiin.oty.dy" target="oaiirotaiin">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="sokaiin.oty.dy" target="saiin.olcthr">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="sokaiin.oty.dy" target="skar.shedy">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="sokaiin.oty.dy" target="saiin.ytaiin">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="sokaiin.oty.dy" target="daiin.cthey">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="olkeedal" target="okal">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="ydar.cholcthom" target="ykar.chedy">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="ydar.cholcthom" target="saiin.olcthr">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="ydar.cholcthom" target="ychody.chotom">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="qotchor.daiin" target="dchor.okaiiin">
+      <data key="d0">0.46153846153846156</data>
+    </edge>
+    <edge source="qotchor.daiin" target="sodal.saiin">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="qotchor.daiin" target="qoky.daiin">
+      <data key="d0">0.38461538461538464</data>
+    </edge>
+    <edge source="qotchor.daiin" target="otchol.odaiim">
+      <data key="d0">0.3076923076923077</data>
+    </edge>
+    <edge source="qotchor.daiin" target="sotoiiin">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="qotchor.daiin" target="oaiirotaiin">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="qotchor.daiin" target="dytchor.dary">
+      <data key="d0">0.38461538461538464</data>
+    </edge>
+    <edge source="qotchor.daiin" target="qokar.odaiin">
+      <data key="d0">0.38461538461538464</data>
+    </edge>
+    <edge source="qotchor.daiin" target="chotcheol.dchol">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="qotchor.daiin" target="yto.chol.daiin">
+      <data key="d0">0.2857142857142857</data>
+    </edge>
+    <edge source="qotchor.daiin" target="qoar.daiin.dam">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="qotchor.daiin" target="ytoaiin">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="qotchor.daiin" target="dchor.cthodaiin">
+      <data key="d0">0.4666666666666667</data>
+    </edge>
+    <edge source="ykaly" target="saly">
+      <data key="d0">0.4</data>
+    </edge>
+    <edge source="ykaly" target="ykyk.dalory">
+      <data key="d0">0.5454545454545454</data>
+    </edge>
+    <edge source="ykaly" target="okal">
+      <data key="d0">0.4</data>
+    </edge>
+    <edge source="doiin.shoshy" target="doiin.chor.chor">
+      <data key="d0">0.4</data>
+    </edge>
+    <edge source="doiin.shoshy" target="dcheoaiin.shky">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="doiin.shoshy" target="soiin.chtain">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="doiin.shoshy" target="qolkaiin.shey">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="doiin.shoshy" target="ol.sho.chy">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="doiin.shoshy" target="saiin.olcthr">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="doiin.shoshy" target="dolchsody">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="doiin.shoshy" target="daiin.cthey">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="oparairdly" target="otardaly">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="soysar.cheor" target="sodar.oloky">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="soysar.cheor" target="ykar.chedy">
+      <data key="d0">0.4166666666666667</data>
+    </edge>
+    <edge source="soysar.cheor" target="osocthor.ytchor">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="soysar.cheor" target="skar.shedy">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="soysar.cheor" target="ycheod">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="doiin.chor.chor" target="soiin.chtain">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="doiin.chor.chor" target="qoa.cholar.chey">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="doiin.chor.chor" target="ol.sho.chy">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="doiin.chor.chor" target="saiin.olcthr">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="doiin.chor.chor" target="osocthor.ytchor">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="doiin.chor.chor" target="daiin.cthey">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="dcheoaiin.shky" target="qolkaiin.shey">
+      <data key="d0">0.42857142857142855</data>
+    </edge>
+    <edge source="dcheoaiin.shky" target="daiin.cthey">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="dcheoaiin.shky" target="chol.chey">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="saly" target="fary">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="saly" target="als">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="saly" target="dary">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="saly" target="salf">
+      <data key="d0">0.25</data>
+    </edge>
+    <edge source="saly" target="rary">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="opcholdg" target="opcholdy">
+      <data key="d0">0.125</data>
+    </edge>
+    <edge source="opcholdg" target="otchol.odaiim">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="opcholdg" target="dolchsody">
+      <data key="d0">0.5555555555555556</data>
+    </edge>
+    <edge source="opcholdg" target="yto.chol.daiin">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="fcho.tcheychedy" target="tcheol.kcheedy">
+      <data key="d0">0.4666666666666667</data>
+    </edge>
+    <edge source="fcho.tcheychedy" target="chol.chey">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="195" target="192">
+      <data key="d0">0.3333333333333333</data>
+    </edge>
+    <edge source="sorain" target="soiin.chtain">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="sorain" target="okain.a">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="sorain" target="sodal.saiin">
+      <data key="d0">0.5454545454545454</data>
+    </edge>
+    <edge source="sorain" target="sotoiiin">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="sorain" target="qokar.odaiin">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="sorain" target="saiin">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="sorain" target="ytoaiin">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="sorain" target="s.air">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="dchor.okaiiin" target="otchol.odaiim">
+      <data key="d0">0.46153846153846156</data>
+    </edge>
+    <edge source="dchor.okaiiin" target="sotoiiin">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="dchor.okaiiin" target="oaiirotaiin">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="dchor.okaiiin" target="qokar.odaiin">
+      <data key="d0">0.46153846153846156</data>
+    </edge>
+    <edge source="dchor.okaiiin" target="yto.chol.daiin">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="dchor.okaiiin" target="dchor.cthodaiin">
+      <data key="d0">0.3333333333333333</data>
+    </edge>
+    <edge source="otodol" target="otodara">
+      <data key="d0">0.42857142857142855</data>
+    </edge>
+    <edge source="otodol" target="otardaly">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="opcholdy" target="otchol.odaiim">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="opcholdy" target="sho.chokan.ody">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="opcholdy" target="dytchor.dary">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="opcholdy" target="dolchsody">
+      <data key="d0">0.4444444444444444</data>
+    </edge>
+    <edge source="opcholdy" target="yto.chol.daiin">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="soiin.chtain" target="sodal.saiin">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="soiin.chtain" target="oaiirotaiin">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="soiin.chtain" target="saiin.olcthr">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="soiin.chtain" target="okal.chotaiin">
+      <data key="d0">0.46153846153846156</data>
+    </edge>
+    <edge source="soiin.chtain" target="saiin.ytaiin">
+      <data key="d0">0.3333333333333333</data>
+    </edge>
+    <edge source="soiin.chtain" target="daiin.cthey">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="okain.a" target="qolkaiin.shey">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="okain.a" target="okal">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="okain.a" target="qoar.daiin.dam">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="qotesy" target="qolsa">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="shodaiin.150tol" target="saiin.olcthr">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="sodal.saiin" target="sodar.oloky">
+      <data key="d0">0.5454545454545454</data>
+    </edge>
+    <edge source="sodal.saiin" target="qoky.daiin">
+      <data key="d0">0.45454545454545453</data>
+    </edge>
+    <edge source="sodal.saiin" target="sotoiiin">
+      <data key="d0">0.5454545454545454</data>
+    </edge>
+    <edge source="sodal.saiin" target="qokar.odaiin">
+      <data key="d0">0.4166666666666667</data>
+    </edge>
+    <edge source="sodal.saiin" target="okal.chotaiin">
+      <data key="d0">0.46153846153846156</data>
+    </edge>
+    <edge source="sodal.saiin" target="saiin">
+      <data key="d0">0.5454545454545454</data>
+    </edge>
+    <edge source="sodal.saiin" target="saiin.ytaiin">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="sodal.saiin" target="yto.chol.daiin">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="sodal.saiin" target="qoar.daiin.dam">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="qokal.orol" target="sodar.oloky">
+      <data key="d0">0.5454545454545454</data>
+    </edge>
+    <edge source="qokal.orol" target="qokar.odaiin">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="qokal.orol" target="qokal">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="qokal.orol" target="ofar.oeoldan">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="sodar.oloky" target="qokar.odaiin">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="sodar.oloky" target="skar.shedy">
+      <data key="d0">0.5454545454545454</data>
+    </edge>
+    <edge source="sodar.oloky" target="otardaly">
+      <data key="d0">0.5454545454545454</data>
+    </edge>
+    <edge source="sodar.oloky" target="ofar.oeoldan">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="qolkaiin.shey" target="skar.shedy">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="qolkaiin.shey" target="daiin.cthey">
+      <data key="d0">0.46153846153846156</data>
+    </edge>
+    <edge source="qolkaiin.shey" target="qoar.daiin.dam">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="qolkaiin.shey" target="tolkeey.ctheey">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="ykar.chedy" target="tcheol.kcheedy">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="ykar.chedy" target="skar.shedy">
+      <data key="d0">0.2</data>
+    </edge>
+    <edge source="ykar.chedy" target="chol.chey">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="ykar.chedy" target="tolkeey.ctheey">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="qoky.daiin" target="qokar.odaiin">
+      <data key="d0">0.25</data>
+    </edge>
+    <edge source="qoky.daiin" target="okal.chotaiin">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="qoky.daiin" target="saiin.ytaiin">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="qoky.daiin" target="yto.chol.daiin">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="qoky.daiin" target="qoar.daiin.dam">
+      <data key="d0">0.42857142857142855</data>
+    </edge>
+    <edge source="qoky.daiin" target="ytoaiin">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="otchol.odaiim" target="dytchor.dary">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="otchol.odaiim" target="qokar.odaiin">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="otchol.odaiim" target="chotcheol.dchol">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="otchol.odaiim" target="yto.chol.daiin">
+      <data key="d0">0.35714285714285715</data>
+    </edge>
+    <edge source="otchol.odaiim" target="dchor.cthodaiin">
+      <data key="d0">0.4666666666666667</data>
+    </edge>
+    <edge source="otchol.odaiim" target="otol.dol.oldair">
+      <data key="d0">0.4666666666666667</data>
+    </edge>
+    <edge source="ychololkeeoldy" target="tcheol.kcheedy">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="ychololkeeoldy" target="ycheeo.lkeey">
+      <data key="d0">0.42857142857142855</data>
+    </edge>
+    <edge source="ychololkeeoldy" target="ycheod">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="ychololkeeoldy" target="chol.chey">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="fary" target="dary">
+      <data key="d0">0.25</data>
+    </edge>
+    <edge source="fary" target="rary">
+      <data key="d0">0.25</data>
+    </edge>
+    <edge source="raral" target="dairal">
+      <data key="d0">0.3333333333333333</data>
+    </edge>
+    <edge source="raral" target="rary">
+      <data key="d0">0.4</data>
+    </edge>
+    <edge source="raral" target="otardaly">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="192" target="172">
+      <data key="d0">0.3333333333333333</data>
+    </edge>
+    <edge source="sotoiiin" target="qokar.odaiin">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="sotoiiin" target="saiin">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="sotoiiin" target="ytoaiin">
+      <data key="d0">0.375</data>
+    </edge>
+    <edge source="sho.chokan.ody" target="qoa.cholar.chey">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="sho.chokan.ody" target="dolchsody">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="sho.chokan.ody" target="shos.chckhol.n">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="qoa.cholar.chey" target="ol.sho.chy">
+      <data key="d0">0.4666666666666667</data>
+    </edge>
+    <edge source="qoa.cholar.chey" target="chol.chey">
+      <data key="d0">0.4</data>
+    </edge>
+    <edge source="oaiirotaiin" target="qokar.odaiin">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="oaiirotaiin" target="okal.chotaiin">
+      <data key="d0">0.38461538461538464</data>
+    </edge>
+    <edge source="oaiirotaiin" target="saiin.ytaiin">
+      <data key="d0">0.3333333333333333</data>
+    </edge>
+    <edge source="oaiirotaiin" target="ytoaiin">
+      <data key="d0">0.5454545454545454</data>
+    </edge>
+    <edge source="dytchor.dary" target="otodara">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="dytchor.dary" target="dolchsody">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="dytchor.dary" target="yto.chol.daiin">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="dytchor.dary" target="chol.chey">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="dytchor.dary" target="otardaly">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="otodara" target="dary">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="otodara" target="otardaly">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="qokar.odaiin" target="okal.chotaiin">
+      <data key="d0">0.38461538461538464</data>
+    </edge>
+    <edge source="qokar.odaiin" target="saiin.ytaiin">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="qokar.odaiin" target="yto.chol.daiin">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="qokar.odaiin" target="qoar.daiin.dam">
+      <data key="d0">0.42857142857142855</data>
+    </edge>
+    <edge source="qokar.odaiin" target="ytoaiin">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="qokar.odaiin" target="dchor.cthodaiin">
+      <data key="d0">0.4666666666666667</data>
+    </edge>
+    <edge source="qokar.odaiin" target="otardaly">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="qokar.odaiin" target="ofar.oeoldan">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="ol.sho.chy" target="tolkeey.ctheey">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="saiin.olcthr" target="saiin">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="saiin.olcthr" target="saiin.ytaiin">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="saiin.olcthr" target="daiin.cthey">
+      <data key="d0">0.4166666666666667</data>
+    </edge>
+    <edge source="chokeol.dchoty" target="chotcheol.dchol">
+      <data key="d0">0.3333333333333333</data>
+    </edge>
+    <edge source="chokeol.dchoty" target="tcheol.kcheedy">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="chokeol.dchoty" target="ychody.chotom">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="chokeol.dchoty" target="chol.chey">
+      <data key="d0">0.42857142857142855</data>
+    </edge>
+    <edge source="chotcheol.dchol" target="tcheol.kcheedy">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="chotcheol.dchol" target="yto.chol.daiin">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="chotcheol.dchol" target="chol.chey">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="okal.chotaiin" target="saiin.ytaiin">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="okal.chotaiin" target="yto.chol.daiin">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="okal.chotaiin" target="dchor.cthodaiin">
+      <data key="d0">0.4666666666666667</data>
+    </edge>
+    <edge source="ykeol" target="ycheod">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="als" target="salf">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="air" target="dairal">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="air" target="s.air">
+      <data key="d0">0.4</data>
+    </edge>
+    <edge source="tcheol.kcheedy" target="ycheeo.lkeey">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="tcheol.kcheedy" target="rchedy.qokedy">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="tcheol.kcheedy" target="dolchsody">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="tcheol.kcheedy" target="chol.chey">
+      <data key="d0">0.35714285714285715</data>
+    </edge>
+    <edge source="tcheol.kcheedy" target="tolkeey.ctheey">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="ycheeo.lkeey" target="rchedy.qokedy">
+      <data key="d0">0.46153846153846156</data>
+    </edge>
+    <edge source="ycheeo.lkeey" target="ycheod">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="ycheeo.lkeey" target="chol.chey">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="ycheeo.lkeey" target="tolkeey.ctheey">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="saiin" target="saiin.ytaiin">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="saiin" target="ytoaiin">
+      <data key="d0">0.42857142857142855</data>
+    </edge>
+    <edge source="dary" target="dairal">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="dary" target="rary">
+      <data key="d0">0.25</data>
+    </edge>
+    <edge source="saiin.ytaiin" target="daiin.cthey">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="saiin.ytaiin" target="ytoaiin">
+      <data key="d0">0.5833333333333334</data>
+    </edge>
+    <edge source="dolchsody" target="ycheod">
+      <data key="d0">0.5555555555555556</data>
+    </edge>
+    <edge source="yto.chol.daiin" target="ytoaiin">
+      <data key="d0">0.5</data>
+    </edge>
+    <edge source="yto.chol.daiin" target="dchor.cthodaiin">
+      <data key="d0">0.4666666666666667</data>
+    </edge>
+    <edge source="yto.chol.daiin" target="otol.dol.oldair">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+    <edge source="ychody.chotom" target="chol.chey">
+      <data key="d0">0.5384615384615384</data>
+    </edge>
+    <edge source="daiin.cthey" target="chol.chey">
+      <data key="d0">0.5454545454545454</data>
+    </edge>
+    <edge source="daiin.cthey" target="tolkeey.ctheey">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="okal" target="qokal">
+      <data key="d0">0.2</data>
+    </edge>
+    <edge source="chol.chey" target="tolkeey.ctheey">
+      <data key="d0">0.5714285714285714</data>
+    </edge>
+    <edge source="ofar.oeoldan" target="otol.dol.oldair">
+      <data key="d0">0.5333333333333333</data>
+    </edge>
+  </graph>
+</graphml>
