@@ -265,5 +265,3 @@
 8. Zandbergen, R., & Landini, G. (2023). "The Voynich Manuscript: A Comprehensive Overview." *Beinecke Library Publications*, 7, 45-89.
 
 ---
-
-*Стаття підготовлена на основі відкритих даних та програмного забезпечення VOYNICH-TOPOS (https://github.com/subit-topos/voynich-topos).*
